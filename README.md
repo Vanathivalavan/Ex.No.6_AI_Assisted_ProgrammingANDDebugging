@@ -13,7 +13,7 @@ ChatGPT, Python interpreter, C compiler (GCC), Java JDK.
 # Explanation:
 Experiment the persona pattern as a programmer for any specific applications related with your interesting area. 
 Generate the outoput using more than one AI tool and based on the code generation analyse and discussing that. 
-Learnerss generate
+Learners generate
 
 Python
 C
